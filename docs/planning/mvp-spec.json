@@ -1,0 +1,75 @@
+{
+  "project_name": "QR-Menu-MVP",
+  "version": "1.0.0",
+  "objective": "Cung cấp menu kỹ thuật số qua mã QR và giao diện quản lý món ăn cơ bản trong 24h.",
+  "tech_stack": {
+    "frontend": "ReactJS (TailwindCSS cho UI nhanh)",
+    "backend": "FastAPI (Python)",
+    "database": "Supabase (PostgreSQL)",
+    "deployment": "Vercel (Monorepo hoặc tách biệt Client/Server)"
+  },
+  "database_schema": {
+    "tables": [
+      {
+        "table_name": "categories",
+        "columns": {
+          "id": "uuid (Primary Key)",
+          "name": "string (Tên danh mục)",
+          "display_order": "integer (Thứ tự hiển thị)"
+        }
+      },
+      {
+        "table_name": "products",
+        "columns": {
+          "id": "uuid (Primary Key)",
+          "category_id": "uuid (Foreign Key)",
+          "name": "string (Tên món)",
+          "price": "numeric (Giá tiền)",
+          "image_url": "string (Link ảnh)",
+          "is_available": "boolean (Trạng thái còn/hết hàng)",
+          "description": "text (Mô tả ngắn)"
+        }
+      }
+    ]
+  },
+  "api_endpoints": {
+    "customer_side": [
+      {
+        "path": "/api/v1/menu",
+        "method": "GET",
+        "description": "Lấy toàn bộ danh mục và món ăn đang hoạt động"
+      }
+    ],
+    "admin_side": [
+      {
+        "path": "/api/v1/admin/categories",
+        "method": "CRUD (GET, POST, PUT, DELETE)",
+        "description": "Quản lý danh mục món ăn"
+      },
+      {
+        "path": "/api/v1/admin/products",
+        "method": "CRUD (GET, POST, PUT, DELETE)",
+        "description": "Quản lý chi tiết món ăn"
+      }
+    ]
+  },
+  "frontend_routing": {
+    "customer_view": {
+      "path": "/",
+      "description": "Trang menu hiển thị cho khách hàng khi quét mã QR. Thiết kế Mobile-first.",
+      "features": ["Cuộn theo danh mục", "Hiển thị giá/ảnh", "Trạng thái còn/hết"]
+    },
+    "admin_view": {
+      "path": "/admin-portal",
+      "description": "Trang quản lý dành cho chủ nhà hàng (User).",
+      "features": ["Bảng danh sách món", "Form thêm/sửa nhanh", "Nút bật/tắt hết hàng"]
+    }
+  },
+  "mvp_deployment_plan": {
+    "step_1": "Khởi tạo Project Supabase, tạo 2 bảng Categories và Products.",
+    "step_2": "Viết FastAPI kết nối Supabase, tạo endpoint GET /menu đầu tiên.",
+    "step_3": "Build giao diện React hiển thị danh sách từ API (Customer Side).",
+    "step_4": "Build giao diện Admin đơn giản (sử dụng HTML Table và Form).",
+    "step_5": "Deploy lên Vercel và dùng URL trang chủ để tạo QR Code."
+  }
+}

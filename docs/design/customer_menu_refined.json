@@ -1,0 +1,11 @@
+{
+  "screen": "Customer Menu (Refined)",
+  "description": "Màn hình menu cho khách hàng, mobile-first. Hiển thị danh mục dạng tab hoặc anchor sticky, cuộn theo danh mục. Mỗi món: ảnh lớn, tên, giá (VND), trạng thái còn/hết hàng, mô tả ngắn. Món hết hàng hiển thị mờ, badge 'Hết hàng'. Không có nút đặt món.",
+  "components": [
+    "Category Tabs/Anchors: sticky trên đầu, cuộn tới danh mục tương ứng",
+    "Card: Món ăn (ảnh, tên, giá, mô tả, badge trạng thái)",
+    "Badge: Hết hàng (nếu is_available=false, badge màu xám, text 'Hết hàng')"
+  ],
+  "layout": "Mobile 375px+, cuộn dọc, danh mục sticky trên cùng. Card món ăn full width, ảnh bo góc, spacing lớn, font Inter/Instrument Serif cho giá. Món hết hàng opacity 0.5, badge nổi bật.",
+  "notes": "Không có chức năng đặt món. Loading state khi fetch menu. Hiển thị lỗi nếu API fail. Không cần auth."
+}

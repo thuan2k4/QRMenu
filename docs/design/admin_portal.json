@@ -1,0 +1,13 @@
+{
+  "screen": "Admin Portal",
+  "description": "Trang quản trị dành cho chủ nhà hàng. Giao diện desktop, hiển thị bảng danh sách món ăn, danh mục, trạng thái còn/hết hàng, nút toggle trạng thái, form thêm/sửa món (modal hoặc inline). Table sử dụng style tối giản, không border, phân biệt dòng bằng màu nền. Các nút hành động (edit, delete, toggle) nằm bên phải từng dòng. Có sticky header cho table. Responsive cơ bản.",
+  "components": [
+    "Table: danh sách món ăn (columns: Tên món, Danh mục, Giá, Ảnh, Trạng thái, Hành động)",
+    "Button: Thêm món mới (nổi bật, đặt ở góc trên phải table)",
+    "Modal/Form: Thêm/Sửa món (fields: Tên, Giá, Ảnh, Danh mục, Mô tả, Trạng thái)",
+    "Toggle: Trạng thái còn/hết hàng (ngay trên table, không reload trang)",
+    "Badge: Hết hàng (nếu is_available=false, badge màu xám, text 'Hết hàng')"
+  ],
+  "layout": "Table chiếm phần lớn diện tích, form/modal overlay khi thêm/sửa. Sử dụng spacing lớn, font Inter, màu nền trắng/xám nhạt, không dùng border chia table. Các nút sử dụng màu đen/trắng, hover đổi màu nền nhẹ.",
+  "notes": "Không cần auth cho MVP. Khi thao tác CRUD, hiển thị toast thông báo thành công/thất bại. Loading state khi fetch data."
+}

@@ -1,0 +1,12 @@
+{
+  "screen": "QR Landing / Onboarding",
+  "description": "Màn hình onboarding sau khi scan QR, mobile-first. Hiển thị các bước hướng dẫn sử dụng menu QR, có thể là slider hoặc stepper. Giao diện tối giản, icon đơn sắc, text ngắn gọn, nút bắt đầu.",
+  "components": [
+    "Stepper/Slider: các bước hướng dẫn",
+    "Icon: minh hoạ từng bước (đen/trắng)",
+    "Text: mô tả ngắn từng bước",
+    "Button: Bắt đầu (nổi bật, bo tròn)"
+  ],
+  "layout": "Stepper/slider chiếm phần lớn màn hình, icon lớn, text bên dưới, nút ở cuối. Spacing lớn, font Inter. Màu nền trắng/xám nhạt.",
+  "notes": "Có thể bỏ qua onboarding nếu không cần. Responsive cho mobile."
+}

@@ -1,0 +1,11 @@
+{
+  "screen": "QR Landing (Refined)",
+  "description": "Màn hình landing khi khách scan QR, mobile-first. Hiển thị logo nhà hàng, tên nhà hàng, nút vào menu, có thể có intro ngắn hoặc hướng dẫn. Giao diện tối giản, sang trọng, nhiều khoảng trắng.",
+  "components": [
+    "Logo: trung tâm màn hình",
+    "Text: Tên nhà hàng, mô tả ngắn",
+    "Button: Vào menu (nổi bật, bo tròn, màu đen/trắng)"
+  ],
+  "layout": "Logo lớn ở giữa, text bên dưới, nút vào menu ở cuối màn hình (sticky nếu cần). Spacing lớn, font Inter/Instrument Serif. Màu nền trắng hoặc xám nhạt.",
+  "notes": "Không cần auth. Responsive cho mobile."
+}
